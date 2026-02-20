@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canva Premium Education - Design Macam Pro!</title>
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary: #8a2be2;
+            --secondary: #00d2ff;
+            --dark: #1e1e24;
+            --light: #f4f4f8;
+            --white: #ffffff;
+            --text: #333333;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text);
+            background-color: var(--light);
+            line-height: 1.6;
+        }
+
+        /* --- TYPOGRAPHY --- */
+        h1, h2, h3 { color: var(--dark); margin-bottom: 15px; }
+        p { margin-bottom: 15px; }
+        
+        /* --- BUTTONS --- */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(138, 43, 226, 0.3);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(138, 43, 226, 0.5);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, rgba(30,30,36,0.9), rgba(138,43,226,0.8)), url('https://images.unsplash.com/photo-1611162617474-5b21e879e113?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: var(--white);
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .hero h1 { color: var(--white); font-size: 3rem; margin-bottom: 20px; text-transform: capitalize;}
+        .hero p { font-size: 1.2rem; max-width: 600px; margin: 0 auto 30px; }
+
+        /* --- FEATURES SECTION --- */
+        .features { padding: 80px 20px; background: var(--white); text-align: center; }
+        .features h2 { font-size: 2.5rem; margin-bottom: 50px; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-10px); }
+        .card h3 { color: var(--primary); }
+
+        /* --- PRICING SECTION --- */
+        .pricing { padding: 80px 20px; text-align: center; }
+        .pricing-box {
+            background: var(--white);
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 2px solid var(--primary);
+        }
+        .price { font-size: 3rem; font-weight: bold; color: var(--dark); margin: 20px 0; }
+        .pricing-list { list-style: none; margin-bottom: 30px; text-align: left;}
+        .pricing-list li { margin-bottom: 10px; position: relative; padding-left: 25px; }
+        .pricing-list li::before {
+            content: "✅";
+            position: absolute;
+            left: 0;
+        }
+
+        /* --- FAQ SECTION --- */
+        .faq { padding: 80px 20px; background: var(--white); }
+        .faq-container { max-width: 800px; margin: 0 auto; }
+        .faq h2 { text-align: center; font-size: 2.5rem; margin-bottom: 40px; }
+        .accordion {
+            background-color: var(--light);
+            color: var(--dark);
+            cursor: pointer;
+            padding: 18px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: 0.4s;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .active, .accordion:hover { background-color: #e0e0e0; }
+        .panel {
+            padding: 0 18px;
+            background-color: white;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.2s ease-out;
+            margin-bottom: 10px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .features h2 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Design Lebih Pro, Harga Lebih Jimat!</h1>
+        <p>Buka potensi kreativiti anda tanpa had. Akses jutaan template, elemen premium, dan tools AI eksklusif dengan <strong>Canva Premium Education</strong> hari ini.</p>
+        <a href="#harga" class="btn">Dapatkan Akses Sekarang</a>
+    </section>
+
+    <section class="features">
+        <h2>Kenapa Anda Wajib Guna Canva Premium?</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>👑 Akses Tanpa Had</h3>
+                <p>Gunakan semua elemen, gambar, video, dan template bertanda 'Mahkota' tanpa perlu bayar ekstra.</p>
+            </div>
+            <div class="card">
+                <h3>✂️ Background Remover</h3>
+                <p>Buang latar belakang gambar dengan hanya 1 klik. Sesuai untuk buat poster atau bahan marketing produk.</p>
+            </div>
+            <div class="card">
+                <h3>🤖 Magic AI Tools</h3>
+                <p>Gunakan teknologi AI terbaru dari Canva seperti Magic Write, Magic Edit, dan Magic Resize dengan mudah.</p>
+            </div>
+            <div class="card">
+                <h3>🚀 Jimat Ribuan Ringgit</h3>
+                <p>Tak perlu langgan dengan harga asal yang mahal. Kami berikan harga durian runtuh khas untuk anda.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="harga" class="pricing">
+        <h2>Tawaran Istimewa Untuk Anda</h2>
+        <p>Jangan lepaskan peluang keemasan ini. Harga mungkin naik bila-bila masa!</p>
+        
+        <div class="pricing-box">
+            <h3>Akses Premium Education</h3>
+            <div class="price">RM 25<span style="font-size: 1rem; color: #777;">/sekali bayar</span></div>
+            <ul class="pricing-list">
+                <li>Jutaan Premium Template</li>
+                <li>1-Click Background Remover</li>
+                <li>Brand Kit & Custom Fonts</li>
+                <li>100GB Cloud Storage</li>
+                <li>Akses Terus ke Emel Sendiri</li>
+                <li>Support dari Admin 24/7</li>
+            </ul>
+            <a href="https://wa.me/60123456789?text=Hai%20saya%20berminat%20nak%20beli%20Canva%20Premium%20Education!" target="_blank" class="btn" style="width: 100%; text-align: center;">Beli Sekarang via WhatsApp</a>
+            <p style="margin-top: 15px; font-size: 0.9rem; color: #555;">Proses setup hanya ambil masa 5 minit!</p>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="faq-container">
+            <h2>Soalan Lazim (FAQ)</h2>
+            
+            <button class="accordion">Adakah ini guna emel peribadi saya sendiri?</button>
+            <div class="panel">
+                <p>Ya! Anda boleh gunakan emel peribadi anda sendiri yang sedia ada. Kami akan hantar jemputan (invite link) terus ke emel anda.</p>
+            </div>
+
+            <button class="accordion">Adakah fail design lama saya akan hilang?</button>
+            <div class="panel">
+                <p>Tidak. Design peribadi anda akan kekal di dalam akaun anda. Ruang kerja (workspace) premium adalah berasingan dan anda boleh bertukar antara kedua-duanya bila-bila masa.</p>
+            </div>
+
+            <button class="accordion">Adakah bayaran ini bulanan atau sekali seumur hidup?</button>
+            <div class="panel">
+                <p>Ini adalah bayaran sekali sahaja (one-time payment) untuk tempoh akses yang panjang. Anda tak perlu risau tentang caj bulanan kad kredit.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Canva Premium Education. Hak Cipta Terpelihara.</p>
+        <p style="font-size: 0.8rem; margin-top: 10px; color: #aaa;">Disclaimer: Kami tidak berafiliasi secara rasmi dengan syarikat Canva Pty Ltd.</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Smooth scrolling untuk link
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            // Logik untuk Accordion FAQ
+            var acc = document.getElementsByClassName("accordion");
+            var i;
+
+            for (i = 0; i < acc.length; i++) {
+                acc[i].addEventListener("click", function() {
+                    this.classList.toggle("active");
+                    var panel = this.nextElementSibling;
+                    if (panel.style.maxHeight) {
+                        panel.style.maxHeight = null;
+                    } else {
+                        panel.style.maxHeight = panel.scrollHeight + "px";
+                    } 
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
